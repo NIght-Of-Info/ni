@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="fr">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1" name="viewport"/>
+  <meta content="Boîte noire — archives du jeu Crépuscule." name="description"/>
+  <title>
+   Boîte noire
+  </title>
+  <link href="style.css" rel="stylesheet"/>
+ </head>
+ <body data-route="automatisation-recherche" data-standalone="0" data-theme="safelight">
+  <header class="top">
+   <div class="top-inner">
+    <span aria-hidden="true" class="barcode">
+    </span>
+    <a aria-label="Accueil" class="brand" data-route="debut" href="index.html">
+     <span aria-hidden="true" class="mark">
+      <i>
+      </i>
+      <i>
+      </i>
+      <i>
+      </i>
+      <i>
+      </i>
+      <i>
+      </i>
+      <i>
+      </i>
+      <i>
+      </i>
+      <i>
+      </i>
+      <i>
+      </i>
+     </span>
+     Boîte noire
+    </a>
+    <nav aria-label="Navigation principale">
+     <a aria-label="Accueil" data-route="debut" href="index.html">
+      Accueil
+     </a>
+     <a aria-label="Accueil" data-route="archives" href="rafale.html">
+      Archives
+     </a>
+     <a aria-label="Recherche" data-route="search" href="search.html">
+      Gogol
+     </a>
+     <a aria-label="Journaux" data-route="logs" href="logs.html">
+      Journaux
+     </a>
+     <a aria-label="Terminal" data-route="terminal" href="terminal.html">
+      Terminal
+     </a>
+     <a aria-label="GitHub" href="https://github.com/" id="github" rel="noopener noreferrer" target="_blank">
+      GitHub ↗
+     </a>
+    </nav>
+    <button aria-expanded="false" aria-label="Afficher le chronomètre" class="clock-toggle" hidden="" id="clockToggle" type="button">
+     ◷
+     <span>
+      60:00
+     </span>
+    </button>
+    <span aria-hidden="true" class="barcode end">
+    </span>
+   </div>
+  </header>
+  <section aria-label="Boîte noire" class="hero">
+   <div aria-hidden="true" class="hero-meta">
+    <span>
+     [ 00 / 01 ]
+    </span>
+    <span>
+     LOREM IPSUM / DOLOR SIT AMET
+    </span>
+   </div>
+   <div aria-hidden="true" class="matrix" id="matrix-title">
+    <span class="matrix-fallback">
+     BOÎTE NOIRE
+    </span>
+   </div>
+   <div class="hero-caption">
+    <p>
+     [ ARCHIVES ]
+    </p>
+    <p>
+     01. CONSULTATION
+     <br/>
+     02. RECHERCHE
+    </p>
+    <p>
+     DOCUMENT DE SYNTHÈSE / FONDS DOCUMENTAIRE
+    </p>
+    <a aria-label="Accéder au document" href="#main">
+     LIRE →
+    </a>
+   </div>
+  </section>
+  <div class="search-band">
+   <div class="search-inner">
+    <label class="search-label" for="q">
+     Gogol /
+    </label>
+    <form action="search.html" class="search-form" id="searchForm" role="search">
+     <div class="search-input">
+      <svg aria-hidden="true" fill="none" height="17" stroke="currentColor" stroke-width="1.6" viewbox="0 0 24 24" width="17">
+       <circle cx="10" cy="10" r="6.5">
+       </circle>
+       <path d="m15 15 6 6">
+       </path>
+      </svg>
+      <input aria-label="Recherche dans Gogol" autocomplete="off" id="q" name="q" placeholder="Rechercher dans Gogol…" type="search"/>
+     </div>
+     <button aria-label="Rechercher dans Gogol" class="primary" type="submit">
+      Rechercher
+     </button>
+ </form>
+    <span aria-hidden="true" class="search-shortcut">
+     [ / ]
+    </span>
+   </div>
+  </div>
+  <main class="shell" id="main">
+  </main>
+  <footer class="footer">
+   <span aria-hidden="true" class="barcode">
+   </span>
+   <a data-route="archives" href="rafale.html">
+    Archives
+   </a>
+   <a aria-label="Journaux" data-route="logs" href="logs.html">
+    Journaux ↗
+   </a>
+   <a aria-label="Terminal" data-route="terminal" href="terminal.html">
+    Terminal ↗
+   </a>
+   <span aria-hidden="true" class="barcode end">
+   </span>
+  </footer>
+  <div class="sr" id="status" role="status">
+  </div>
+  <noscript>
+   JavaScript est nécessaire pour jouer.
+  </noscript>
+  <script src="lore.js">
+  </script>
+  <script src="parcours.js">
+  </script>
+  <script src="transmission.js">
+  </script>
+  <script src="runner.js">
+  </script>
+  <script src="minigames.js">
+  </script>
+  <script src="app.js">
+  </script>
+  <script src="visual.js">
+  </script>
+  <script src="cat-assets.js">
+  </script>
+  <script src="cat.js">
+  </script>
+   <script src="music.js"></script>
+ </body>
+</html>
